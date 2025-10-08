@@ -1,0 +1,80 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.register{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px;
+
+}
+.register h1{
+    text-align: center;
+    margin: 10px;
+}
+.register h3{ 
+    margin: 10px;
+}
+.register input{
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+}
+.register select{
+    width: 87%;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+}
+#btn-cancel{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: 0;
+    padding: 10px;
+}
+#btn-cancel:hover{
+    background-color: rgb(255, 0, 64);
+}
+#btn-save{
+    background-color: rgb(2, 155, 71);
+    color: white;
+    border-radius: 5px;
+    border: 0;
+    padding: 10px;
+}
+#btn-save:hover{
+    background-color: rgb(3, 185, 79);
+}
+.profile-form{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    padding: 30px;
+    box-shadow: 0 0 10px;
+    border-radius: 10px;
+    margin: 0 50px;
+}
+.profile-form h2{
+    text-align: center;
+}
+.profile-form img{
+    width: 300px;
+    height: 300px;
+    margin: 20px 0;
+    display: block;
+    margin: auto;
+    border-radius: 150px;
+}
